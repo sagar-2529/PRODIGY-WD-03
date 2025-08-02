@@ -1,0 +1,59 @@
+    body{
+        background-color: pink;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        font-family: sans-serif;
+    }
+    button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 10px;
+    transition: all 0.2s ease;
+}
+
+#vsComputerBtn {
+    background-color: #4CAF50;  /* Green */
+    color: white;
+}
+
+#vsComputerBtn:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+.ngame {
+    background-color: #FF9800;  /* Orange */
+    color: white;
+}
+
+.ngame:hover {
+    background-color: #fb8c00;
+    transform: scale(1.05);
+}
+
+    .container{
+        height: 50vh;
+    }
+    .box{
+        height: 100px;
+        width: 100px;
+        background-color: white;
+        border-radius: 0.5rem;
+        box-shadow: black;
+    }
+    .game{
+        display: grid;
+        grid-template-columns: repeat(3, 100px);
+        grid-template-rows: repeat(3, 100px);
+        justify-content: center;
+        align-items: center;
+        gap: 1.5vmin;
+    }
+  
